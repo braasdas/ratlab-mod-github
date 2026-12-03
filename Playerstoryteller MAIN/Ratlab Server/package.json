@@ -15,7 +15,7 @@
     "express": "^4.18.2",
     "node-fetch": "^2.6.7",
     "socket.io": "^4.6.1",
-    "ws": "^8.18.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "chai": "^4.5.0",
